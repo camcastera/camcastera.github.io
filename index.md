@@ -15,10 +15,6 @@ From 2022 to 2024, I was a postdoc at the [University of Tübingen](https://uni-
 
 My research focuses on optimization algorithms for machine learning (mainly second-order methods with application to deep learning), and [learning optimization algorithms](https://arxiv.org/abs/2405.18222).
 
-<!-- ## Open position
----------------------
-
-I have an open position for a Master internship (2027) on memory–gradient trade-offs in finite-sum optimization, co-supervised with J.-F. Aujol. Details and the application process can be found in this [document](/documents/Internship_VarianceReduction_2627.pdf). -->
 
 
 ## Research interests
