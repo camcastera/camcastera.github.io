@@ -1,4 +1,4 @@
-#### Stochastic Adaptive Gradient Descent Without Descent (2025)
+#### Stochastic Adaptive Descent Without Descent (2025)
 
 J.-F. Aujol, J. Bigot, C. Castera  
 _Preprint_  
