@@ -2,4 +2,5 @@
 
 T. Natu, C. Castera, J. Fadili, P. Ochs  
 _Optimization_  
-[Journal](https://www.tandfonline.com/doi/full/10.1080/02331934.2026.2642342) |[arXiv](https://arxiv.org/abs/2312.06366)
+[Optimization](https://www.tandfonline.com/doi/full/10.1080/02331934.2026.2642342) \| [arXiv](https://arxiv.org/abs/2312.06366)
+
