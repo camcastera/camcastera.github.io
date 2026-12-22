@@ -9,7 +9,7 @@ title: Welcome
 ---------------------
 
 
-I am an associate professor ("maître de conférences" in french) in optimization and machine learning at the [Institut de Mathemétiques de Bordeaux](https://www.math.u-bordeaux.fr/imb/spip.php) (IMB).
+I am an associate professor ("maître de conférences" in french) in optimization and machine learning at the [Institut de Mathématiques de Bordeaux](https://www.math.u-bordeaux.fr/imb/spip.php) (IMB).
 
 From 2022 to 2024, I was a postdoc at the [University of Tübingen](https://uni-tuebingen.de/en/faculties/faculty-of-science/departments/mathematics/department/), working on the [TRINOM-DS](https://www.mop.uni-saarland.de/research/trinomDS/index.shtml) project. Prior to that, I did my PhD (2018-2021) at the [IRIT](https://www.irit.fr/) laboratory in Toulouse, within the [FACTORY](http://projectfactory.irit.fr/) project. My thesis is available [here](https://theses.hal.science/tel-04186508).
 
@@ -24,8 +24,10 @@ My research focuses on optimization algorithms for machine learning (mainly seco
 *   Learning to optimize
 *   Optimization for deep learning & automatic hyper-parameter tuning
 
-## Selected publications
+## Selected recent work
 ---------------------
+
+{% include_relative _tabs/Publications/BCARZ26.md %}
 
 {% include_relative _tabs/Publications/CTA26.md %}
 

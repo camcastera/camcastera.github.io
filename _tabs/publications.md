@@ -11,6 +11,10 @@ See also [google scholar](https://scholar.google.fr/citations?user=FjQAMMUAAAAJ&
 ## Preprints
 ---------
 
+{% include_relative Publications/BCARZ26.md %}
+
+{% include_relative Publications/TCP26b.md %}
+
 {% include_relative Publications/CTA26.md %}
 
 {% include_relative Publications/ABC25.md %}
